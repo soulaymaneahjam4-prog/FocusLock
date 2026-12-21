@@ -8,7 +8,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Unzip project
-        run: unzip -q FocusLock.zip
+        run: unzip -q ./*.zip
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
